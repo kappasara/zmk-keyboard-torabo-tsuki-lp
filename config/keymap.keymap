@@ -200,8 +200,8 @@
         layer_Mouse {
             bindings = <
 &trans  &trans  &trans  &trans     &trans     &trans                    &trans  &trans    &trans     &trans    &trans   &trans
-&trans  &mo 2   &trans  &trans     &trans     &trans                    &trans  &trans    &trans     &mkp RCLK &mo 1    &trans
-&trans  &trans  &trans  &trans     &trans     &trans    &trans  &trans  &trans  &mkp MB4  &mkp LCLK  &mo 2     &trans   &mkp MB5
+&trans  &mo 2   &trans  &trans     &trans     &trans                    &trans  &trans    &trans     &mkp RCLK &mo 1    &kp LC(ENTER)
+&trans  &trans  &trans  &trans     &trans     &trans    &trans  &trans  &trans  &mkp MB4  &mkp LCLK  &mo 2     &mkp MB5  &kp LC(SPACE)
 &trans  &trans  &trans  &trans     &trans     &trans    &trans  &trans  &trans  &mkp MB3  &mo 2      &trans    &trans   &trans
 &trans  &trans  &trans  &trans     &trans     &trans    &trans  &trans  &trans  &trans    &trans     &trans    &trans   &trans
             >;
@@ -272,11 +272,13 @@
         excluded-positions = <
             13 /* Q : mo 2 */
             21 /* O : RCLK */
-            22 /* P : mo 2 */
+            22 /* P : mo 1 */
+            23 /* @ : Ctrl+Enter */
             33 /* J : MB4 */
             34 /* K : LCLK */
             35 /* L : mo 2 */
-            37 /* : : MB5 */
+            36 /* ; : MB5 */
+            37 /* : : Ctrl+Space */
             47 /* M : MB3 */
             48 /* , : mo 2 */
 
