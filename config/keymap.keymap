@@ -189,11 +189,11 @@
 
         layer_0 {
             bindings = <
-&kp JP_HANZEN  &kp N1   &jis_2    &kp N3    &kp N4  &kp N5                                  &jis_6       &jis_7    &jis_8       &jis_9          &kp N0                &jis_minus
-&kp TAB        &lt 2 Q  &kp W     &kp E     &kp R   &kp T                                   &kp Y        &kp U     &kp I        &kp O           &lt 1 P               &jis_at
-&kp CAPS       &kp A    &kp S     &kp D     &kp F   &kp G        &jis_caret  &jis_lbracket  &kp H        &kp J     &kp K        &lt 2 L         &jis_semi             &jis_colon
-&kp LSHFT      &kp Z    &kp X     &kp C     &kp V   &lt 6 B      &jis_ye_un  &jis_rbracket  &kp N        &kp M     &lt 2 COMMA  &kp DOT         &mt RIGHT_SHIFT FSLH  &kp UP_ARROW
-&kp LCTRL      &tog 3   &kp LGUI  &kp LALT  &kp F2  &lt 3 SPACE  &kp DEL     &kp BACKSPACE  &lt 3 ENTER  &kp BSPC  &kp RALT     &kp LEFT_ARROW  &kp DOWN_ARROW        &kp RIGHT_ARROW
+&kp JP_HANZEN  &kp N1   &jis_2    &kp N3    &kp N4  &kp N5                                  &jis_6         &jis_7    &jis_8       &jis_9          &kp N0                &jis_minus
+&kp TAB        &lt 2 Q  &kp W     &kp E     &kp R   &kp T                                   &kp Y          &kp U     &kp I        &kp O           &lt 1 P               &jis_at
+&kp CAPS       &kp A    &kp S     &kp D     &kp F   &kp G        &jis_caret  &jis_lbracket  &kp H          &kp J     &kp K        &lt 2 L         &jis_semi             &jis_colon
+&kp LSHFT      &kp Z    &kp X     &kp C     &kp V   &lt 6 B      &jis_ye_un  &jis_rbracket  &kp N          &kp M     &lt 2 COMMA  &kp DOT         &mt RIGHT_SHIFT FSLH  &kp UP_ARROW
+&kp LCTRL      &tog 3   &kp LGUI  &kp LALT  &kp F2  &lt 3 SPACE  &kp DEL     &lt 3ENTER     &kp BACKSPACE  &kp BSPC  &kp RALT     &kp LEFT_ARROW  &kp DOWN_ARROW        &kp RIGHT_ARROW
             >;
         };
 
@@ -219,11 +219,11 @@
 
         layer_Fn_Num {
             bindings = <
-&kp ESC  &kp F1    &kp F2     &kp F3     &kp F4   &kp F5                           &kp F6           &kp F7           &kp F8           &kp F9           &kp F10       &kp F11
-&trans   &trans    &trans     &trans     &trans   &trans                           &kp MINUS        &kp KP_NUMBER_7  &kp KP_NUMBER_8  &kp KP_NUMBER_9  &lt 4 PLUS    &kp F12
-&trans   &kp HOME  &kp PG_UP  &kp PG_DN  &kp END  &kp PRINTSCREEN  &trans  &trans  &kp SLASH        &kp KP_NUMBER_4  &kp KP_NUMBER_5  &kp KP_NUMBER_6  &kp ASTERISK  &jis_yen
-&trans   &trans    &trans     &trans     &trans   &trans           &trans  &trans  &kp KP_NUMBER_0  &kp KP_NUMBER_1  &kp KP_NUMBER_2  &kp KP_NUMBER_3  &kp EQUAL     &trans
-&trans   &trans    &trans     &trans     &trans   &trans           &trans  &trans  &kp ENTER        &trans           &trans           &trans           &trans        &trans
+&kp ESC  &kp F1    &kp F2     &kp F3     &kp F4   &kp F5                             &kp F6           &kp F7           &kp F8           &kp F9           &kp F10       &kp F11
+&trans   &trans    &trans     &trans     &trans   &trans                             &kp MINUS        &kp KP_NUMBER_7  &kp KP_NUMBER_8  &kp KP_NUMBER_9  &lt 4 PLUS    &kp F12
+&trans   &kp HOME  &kp PG_UP  &kp PG_DN  &kp END  &kp PRINTSCREEN  &trans  &trans    &kp SLASH        &kp KP_NUMBER_4  &kp KP_NUMBER_5  &kp KP_NUMBER_6  &kp ASTERISK  &jis_yen
+&trans   &trans    &trans     &trans     &trans   &trans           &trans  &trans    &kp KP_NUMBER_0  &kp KP_NUMBER_1  &kp KP_NUMBER_2  &kp KP_NUMBER_3  &kp EQUAL     &trans
+&trans   &trans    &trans     &trans     &trans   &trans           &trans  &kp ENTER &kp BACKSPACE    &trans           &trans           &trans           &trans        &trans
             >;
         };
 
